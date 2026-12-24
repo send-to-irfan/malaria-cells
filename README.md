@@ -19,8 +19,21 @@ Cells are small so low resolution suffices. Aim for top accuracy with a cheap mo
 
 ## Results (held-out test split)
 <!-- RESULTS -->
-_not run yet_
+| run | model | test metrics |
+|---|---|---|
+| baseline | resnet50.a1_in1k | auc=0.9961, accuracy=0.9715, macro_f1=0.9715, balanced_accuracy=0.9715, sensitivity=0.9753, specificity=0.9676 |
+| **ours** | efficientnet_b0.ra_in1k | auc=0.9980, accuracy=0.9773, macro_f1=0.9773, balanced_accuracy=0.9773, sensitivity=0.9845, specificity=0.9700 |
+
+![confusion.png](results/05_malaria_cells/confusion.png)
+![roc.png](results/05_malaria_cells/roc.png)
+![curves.png](results/05_malaria_cells/curves.png)
+![gradcam.png](results/05_malaria_cells/gradcam.png)
 <!-- /RESULTS -->
+
+<!-- NOTES -->
+### Notes on these results
+Test set: 4,134 images, single run. EfficientNet-B0 reaches 97.73% accuracy vs 97.15% for ResNet50 while being a much smaller network (about 5M vs 25M parameters), which is the point of this project (efficiency).
+<!-- /NOTES -->
 
 ## Reproduce
 1. Click the Colab badge, choose a GPU runtime, run all cells (about 20-60 min depending on the project).

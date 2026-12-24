@@ -1,0 +1,117 @@
+{
+  "history": [
+    [
+      {
+        "epoch": 1,
+        "train_loss": 0.33868494708449937,
+        "val_score": 0.9542553331629602
+      },
+      {
+        "epoch": 2,
+        "train_loss": 0.10780621384056997,
+        "val_score": 0.9658861125201011
+      },
+      {
+        "epoch": 3,
+        "train_loss": 0.09350547775551925,
+        "val_score": 0.9654086410813421
+      },
+      {
+        "epoch": 4,
+        "train_loss": 0.08295938648605268,
+        "val_score": 0.968311026774249
+      },
+      {
+        "epoch": 5,
+        "train_loss": 0.07538365100686782,
+        "val_score": 0.9726656207081759
+      },
+      {
+        "epoch": 6,
+        "train_loss": 0.0656993768125327,
+        "val_score": 0.9738743008816002
+      },
+      {
+        "epoch": 7,
+        "train_loss": 0.0587024699766622,
+        "val_score": 0.9724237445230872
+      },
+      {
+        "epoch": 8,
+        "train_loss": 0.05114298073909063,
+        "val_score": 0.9729075892079744
+      },
+      {
+        "epoch": 9,
+        "train_loss": 0.046740720381162,
+        "val_score": 0.973391382257832
+      },
+      {
+        "epoch": 10,
+        "train_loss": 0.04711231777515646,
+        "val_score": 0.9724237767950035
+      }
+    ]
+  ],
+  "name": "05_malaria_cells_baseline",
+  "task": "classification",
+  "classes": [
+    "Parasitized",
+    "Uninfected"
+  ],
+  "model": "resnet50.a1_in1k",
+  "img_size": 128,
+  "folds": 1,
+  "val_best": [
+    0.9738743008816002
+  ],
+  "n_train_val": 23424,
+  "n_test": 4134,
+  "test": {
+    "accuracy": 0.9714562167392357,
+    "balanced_accuracy": 0.9714562167392355,
+    "macro_f1": 0.9714557891595523,
+    "kappa": 0.9429124334784712,
+    "n": 4134,
+    "auc": 0.996143465787741,
+    "sensitivity": 0.9753265602322206,
+    "specificity": 0.9675858732462506,
+    "confusion_matrix": [
+      [
+        2000,
+        67
+      ],
+      [
+        51,
+        2016
+      ]
+    ],
+    "report": {
+      "Parasitized": {
+        "precision": 0.9751340809361287,
+        "recall": 0.9675858732462506,
+        "f1-score": 0.9713453132588635,
+        "support": 2067.0
+      },
+      "Uninfected": {
+        "precision": 0.9678348535765723,
+        "recall": 0.9753265602322206,
+        "f1-score": 0.971566265060241,
+        "support": 2067.0
+      },
+      "accuracy": 0.9714562167392357,
+      "macro avg": {
+        "precision": 0.9714844672563505,
+        "recall": 0.9714562167392355,
+        "f1-score": 0.9714557891595523,
+        "support": 4134.0
+      },
+      "weighted avg": {
+        "precision": 0.9714844672563505,
+        "recall": 0.9714562167392357,
+        "f1-score": 0.9714557891595523,
+        "support": 4134.0
+      }
+    }
+  }
+}
