@@ -1,6 +1,6 @@
 # Malaria Parasite Detection in Blood Smears
 
-[![Open in Colab]( https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/send-to-irfan/maia-malaria-cells/blob/main/notebooks/train_colab.ipynb)
+[![Open in Colab]( https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/send-to-irfan/malaria-cells/blob/main/notebooks/train_colab.ipynb)
 
 **Modality:** Microscopy
 **Dataset:** [iarunava/cell-images-for-detecting-malaria](https://www.kaggle.com/datasets/iarunava/cell-images-for-detecting-malaria)
